@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "kunshan-track-fastener-hub",
+    "name_en": "Kunshan (Jiangsu) Precision Track Fastener Hub",
+    "name_zh": "江苏昆山精密轨道扣件产业带",
+    "province": "Jiangsu",
+    "nearest_ports": "Shanghai Port (45 mins)",
+    "published_oem_factories": 412,
+    "url": "https://www.chinarailgrid.com/hubs/kunshan-track-fastener-hub"
+  },
+  {
+    "slug": "shanghai-anhui-hubei-rail-hub",
+    "name_en": "Shanghai-Anhui-Hubei Rail & Power Equipment Hub",
+    "name_zh": "沪皖鄂轨道交通与电力装备产业带",
+    "province": "Shanghai / Anhui / Hubei",
+    "nearest_ports": "Shanghai Port / Ningbo-Zhoushan Port",
+    "published_oem_factories": 329,
+    "url": "https://www.chinarailgrid.com/hubs/shanghai-anhui-hubei-rail-hub"
+  },
+  {
+    "slug": "shandong-rail-equipment-hub",
+    "name_en": "Shandong Rail Equipment & Rolling-Stock Components Hub",
+    "name_zh": "山东轨交装备与机车车辆配套基地",
+    "province": "Shandong",
+    "nearest_ports": "Qingdao Port / Yantai Port / Rizhao Port",
+    "published_oem_factories": 302,
+    "url": "https://www.chinarailgrid.com/hubs/shandong-rail-equipment-hub"
+  },
+  {
+    "slug": "hengshui-ocs-hardware-hub",
+    "name_en": "Hengshui (Hebei) Railway Hardware & OCS Hub",
+    "name_zh": "河北衡水铁路金具与接触网基地",
+    "province": "Hebei",
+    "nearest_ports": "Tianjin Port",
+    "published_oem_factories": 298,
+    "url": "https://www.chinarailgrid.com/hubs/hengshui-ocs-hardware-hub"
+  },
+  {
+    "slug": "yueqing-electrical-hub",
+    "name_en": "Yueqing / Wenzhou Electrical Capital",
+    "name_zh": "浙江乐清/温州高低压电气之都",
+    "province": "Zhejiang",
+    "nearest_ports": "Ningbo-Zhoushan Port / Shanghai Port",
+    "published_oem_factories": 273,
+    "url": "https://www.chinarailgrid.com/hubs/yueqing-electrical-hub"
+  },
+  {
+    "slug": "guangdong-south-china-rail-hub",
+    "name_en": "Guangdong & South China Rail Transit Hub",
+    "name_zh": "广东及华南轨道交通装备产业带",
+    "province": "Guangdong / Guangxi / Fujian / Yunnan / Guizhou",
+    "nearest_ports": "Shenzhen Port / Guangzhou Nansha Port / Xiamen Port",
+    "published_oem_factories": 263,
+    "url": "https://www.chinarailgrid.com/hubs/guangdong-south-china-rail-hub"
+  },
+  {
+    "slug": "beijing-tianjin-rail-hub",
+    "name_en": "Beijing-Tianjin Rail Transit & Signaling Equipment Hub",
+    "name_zh": "京津轨道交通与信号装备产业带",
+    "province": "Beijing / Tianjin",
+    "nearest_ports": "Tianjin Port / Tianjin Xingang / Beijing Capital Air Cargo",
+    "published_oem_factories": 259,
+    "url": "https://www.chinarailgrid.com/hubs/beijing-tianjin-rail-hub"
+  },
+  {
+    "slug": "henan-rail-electrification-hub",
+    "name_en": "Luoyang / Ruzhou (Henan) Catenary & Traction Hub",
+    "name_zh": "河南洛阳/汝州接触网与牵引供电基地",
+    "province": "Henan",
+    "nearest_ports": "Qingdao Port / Lianyungang Port / Tianjin Xingang Port",
+    "published_oem_factories": 222,
+    "url": "https://www.chinarailgrid.com/hubs/henan-rail-electrification-hub"
+  },
+  {
+    "slug": "sichuan-chongqing-rail-hub",
+    "name_en": "Sichuan-Chongqing Rail Transit Equipment Hub",
+    "name_zh": "成渝轨道交通装备制造产业带",
+    "province": "Sichuan / Chongqing",
+    "nearest_ports": "Shanghai Port / Qinzhou Port (Beibu Gulf)",
+    "published_oem_factories": 193,
+    "url": "https://www.chinarailgrid.com/hubs/sichuan-chongqing-rail-hub"
+  },
+  {
+    "slug": "liaoning-northeast-rail-hub",
+    "name_en": "Liaoning & Northeast China Rail Equipment Hub",
+    "name_zh": "辽宁及东北轨道交通装备产业带",
+    "province": "Liaoning / Jilin / Heilongjiang",
+    "nearest_ports": "Dalian Port / Yingkou Port",
+    "published_oem_factories": 177,
+    "url": "https://www.chinarailgrid.com/hubs/liaoning-northeast-rail-hub"
+  },
+  {
+    "slug": "baoding-power-valley",
+    "name_en": "Baoding (Hebei) Power Valley",
+    "name_zh": "河北保定电力装备产业谷",
+    "province": "Hebei",
+    "nearest_ports": "Tianjin Xingang Port / Qingdao Port",
+    "published_oem_factories": 170,
+    "url": "https://www.chinarailgrid.com/hubs/baoding-power-valley"
+  },
+  {
+    "slug": "shaanxi-baoji-catenary-hub",
+    "name_en": "Shaanxi Baoji Catenary & High-Speed Railway Electrical Hub",
+    "name_zh": "陕西宝鸡接触网与高铁电气化基地",
+    "province": "Shaanxi",
+    "nearest_ports": "Qingdao Port / Lianyungang Port",
+    "published_oem_factories": 161,
+    "url": "https://www.chinarailgrid.com/hubs/shaanxi-baoji-catenary-hub"
+  },
+  {
+    "slug": "zhuzhou-rail-traction-hub",
+    "name_en": "Zhuzhou (Hunan) Rail & Traction Hub",
+    "name_zh": "湖南株洲轨交与牵引动力产业带",
+    "province": "Hunan",
+    "nearest_ports": "Yueyang Chenglingji Port / Shenzhen Yantian / Ningbo Port",
+    "published_oem_factories": 157,
+    "url": "https://www.chinarailgrid.com/hubs/zhuzhou-rail-traction-hub"
+  },
+  {
+    "slug": "shanxi-rail-traction-hub",
+    "name_en": "Shanxi Rail Traction & Heavy-Machinery Hub",
+    "name_zh": "山西轨交牵引与重型装备产业带",
+    "province": "Shanxi",
+    "nearest_ports": "Tianjin Port / Qingdao Port",
+    "published_oem_factories": 108,
+    "url": "https://www.chinarailgrid.com/hubs/shanxi-rail-traction-hub"
+  },
+  {
+    "slug": "pingxiang-insulator-hub",
+    "name_en": "Pingxiang (Jiangxi) Porcelain & Composite Insulator Hub",
+    "name_zh": "江西萍乡电瓷与复合绝缘子基地",
+    "province": "Jiangxi",
+    "nearest_ports": "Ningbo Port / Xiamen Port / Shenzhen Port",
+    "published_oem_factories": 89,
+    "url": "https://www.chinarailgrid.com/hubs/pingxiang-insulator-hub"
+  },
+  {
+    "slug": "china-national-rail-crcc-network",
+    "name_en": "China National CRCC-Certified Railway Suppliers Network",
+    "name_zh": "全国 CRCC 认证铁路核心供应商网络",
+    "province": "China (nationwide)",
+    "nearest_ports": "All major Chinese export ports (Shanghai / Ningbo / Shenzhen / Qingdao / Tianjin)",
+    "published_oem_factories": 76,
+    "url": "https://www.chinarailgrid.com/hubs/china-national-rail-crcc-network"
+  }
+]

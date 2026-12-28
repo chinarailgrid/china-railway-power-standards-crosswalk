@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this railway and power standards crosswalk dataset in engineering documentation, procurement specifications, or research, please cite it as below."
+title: "ChinaRailGrid China Railway & Power Equipment Technical Standards Crosswalk"
+type: dataset
+version: "2026.12"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+url: "https://www.chinarailgrid.com/standards"
+repository-code: "https://github.com/chinarailgrid/china-railway-power-standards-crosswalk"
+authors:
+  - name: "ChinaRailGrid Standards & Engineering Desk"
+    website: "https://www.chinarailgrid.com/verification"
+keywords:
+  - railway-electrification
+  - overhead-catenary-system
+  - chinese-railway-standards
+  - tb-t-standards
+  - gb-t-standards
+  - iec-en-crosswalk
+  - crcc-certification
+  - power-grid-equipment
+abstract: "Open bibliographic dataset and engineering crosswalk mapping 784 Chinese railway and power equipment standards (TB/T, GB/T, CJJ/T) to international reference frameworks (IEC, EN, ISO, IEEE, UIC, AREMA), including lifecycle status, replacement chains, CRCC citation flags, 16 Chinese manufacturing clusters, and 38 equipment subcategories."
