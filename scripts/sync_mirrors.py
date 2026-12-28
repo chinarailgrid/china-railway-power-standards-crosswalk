@@ -82,6 +82,8 @@ from datasets import load_dataset
 crosswalk = load_dataset("chinarailgrid/china-railway-power-standards-crosswalk", "standards_crosswalk", split="train")
 hubs = load_dataset("chinarailgrid/china-railway-power-standards-crosswalk", "standards_hubs", split="train")
 ```
+
+Maintained by [ChinaRailGrid](https://www.chinarailgrid.com/) · Powered by [isot.si](https://isot.si/) (websites, engineering tools, and verified corpora).
 """
 
 

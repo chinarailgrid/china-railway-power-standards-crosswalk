@@ -100,7 +100,7 @@ Maintained by **[ChinaRailGrid](https://www.chinarailgrid.com/)** (`华轨电`),
 2. **Metadata only**: This repository publishes bibliographic records, lifecycle dates, official adoption notices (`IDT`/`MOD`/`NEQ`), and non-normative summaries. Full normative text and copyrightable tables remain with their respective issuing organizations.
 3. **Validation**: Run `python scripts/validate_dataset.py` to verify CSV/JSON integrity.
 
-## Citation & License
+## Citation, Sister Datasets & License
 
 Licensed under [CC-BY-4.0](LICENSE). Permanently archived and mirrored across open-science and developer platforms:
 
@@ -108,5 +108,11 @@ Licensed under [CC-BY-4.0](LICENSE). Permanently archived and mirrored across op
 - **Version `v2026.12.1` DOI**: [https://doi.org/10.5281/zenodo.25724362](https://doi.org/10.5281/zenodo.25724362) ([Zenodo Record](https://zenodo.org/records/25724362))
 - **Hugging Face Datasets (5 interactive CSV subsets)**: [https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk)
 - **Kaggle Public Dataset**: [https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk](https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk)
+- **Sister Dataset #1 (Standards Citation Graph, 5,013 nodes x 48,145 edges)**: [GitHub](https://github.com/chinarailgrid/china-railway-power-standards-citation-graph) · [Hugging Face](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-citation-graph) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-railway-power-standards-citation-graph)
+- **Sister Dataset #2 (CRCC Certification Registry, 5,190 certs / 288 rules)**: [GitHub](https://github.com/chinarailgrid/china-crcc-railway-certification-registry) · [Hugging Face](https://huggingface.co/datasets/chinarailgrid/china-crcc-railway-certification-registry) · [Kaggle](https://www.kaggle.com/datasets/chinarailgrid/china-crcc-railway-certification-registry)
 
 Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) (supported by GitHub's "Cite this repository" BibTeX/APA generator).
+
+---
+
+Maintained by [ChinaRailGrid](https://www.chinarailgrid.com/) · Powered by [isot.si](https://isot.si/) (websites, engineering tools, and verified corpora).
