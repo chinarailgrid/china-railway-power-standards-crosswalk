@@ -102,9 +102,11 @@ Maintained by **[ChinaRailGrid](https://www.chinarailgrid.com/)** (`华轨电`),
 
 ## Citation & License
 
-Licensed under [CC-BY-4.0](LICENSE). Permanently archived on Zenodo:
+Licensed under [CC-BY-4.0](LICENSE). Permanently archived and mirrored across open-science and developer platforms:
 
-- **All Versions (Concept DOI)**: [https://doi.org/10.5281/zenodo.25724361](https://doi.org/10.5281/zenodo.25724361)
+- **All Versions (Zenodo Concept DOI)**: [https://doi.org/10.5281/zenodo.25724361](https://doi.org/10.5281/zenodo.25724361)
 - **Version `v2026.12.1` DOI**: [https://doi.org/10.5281/zenodo.25724362](https://doi.org/10.5281/zenodo.25724362) ([Zenodo Record](https://zenodo.org/records/25724362))
+- **Hugging Face Datasets (5 interactive CSV subsets)**: [https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk](https://huggingface.co/datasets/chinarailgrid/china-railway-power-standards-crosswalk)
+- **Kaggle Public Dataset**: [https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk](https://www.kaggle.com/datasets/chinarailgrid/china-railway-and-power-standards-crosswalk)
 
 Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) (supported by GitHub's "Cite this repository" BibTeX/APA generator).
