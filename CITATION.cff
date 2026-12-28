@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this railway and power standards crosswalk dataset in engineering documentation, procurement specifications, or research, please cite it as below."
 title: "ChinaRailGrid China Railway & Power Equipment Technical Standards Crosswalk"
 type: dataset
-version: "2026.12"
+version: "2026.12.1"
+doi: "10.5281/zenodo.25724361"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25724361"
+    description: "Zenodo Concept DOI (resolves to latest version)"
+  - type: doi
+    value: "10.5281/zenodo.25724362"
+    description: "Zenodo Version DOI for v2026.12.1"
 date-released: "2026-12-28"
 license: CC-BY-4.0
 url: "https://www.chinarailgrid.com/standards"

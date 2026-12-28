@@ -1,5 +1,7 @@
 # China Railway & Power Equipment Standards Crosswalk
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Open, machine-readable bibliographic dataset and engineering reference mapping Chinese railway electrification, track, signaling, and power-grid standards (`TB/T`, `GB/T`, `TB`, `CJJ/T`) to international reference frameworks (`IEC`, `EN`, `ISO`, `IEEE`, `UIC`, `AREMA`).
 
 Maintained by **[ChinaRailGrid](https://www.chinarailgrid.com/)** (`华轨电`), indexing **3,489 Chinese OEM factories**, **8,716 equipment & spare-part models**, **5,190 active CRCC railway product certificates**, and **5,013 technical standards** (375,500 clauses, 88,955 tables, 92,502 extracted spec facts).
@@ -100,4 +102,9 @@ Maintained by **[ChinaRailGrid](https://www.chinarailgrid.com/)** (`华轨电`),
 
 ## Citation & License
 
-Licensed under [CC-BY-4.0](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff).
+Licensed under [CC-BY-4.0](LICENSE). Permanently archived on Zenodo:
+
+- **All Versions (Concept DOI)**: [https://doi.org/10.5281/zenodo.25724361](https://doi.org/10.5281/zenodo.25724361)
+- **Version `v2026.12.1` DOI**: [https://doi.org/10.5281/zenodo.25724362](https://doi.org/10.5281/zenodo.25724362) ([Zenodo Record](https://zenodo.org/records/25724362))
+
+Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) (supported by GitHub's "Cite this repository" BibTeX/APA generator).
