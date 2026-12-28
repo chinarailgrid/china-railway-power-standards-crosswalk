@@ -1,0 +1,46 @@
+{
+  "title": "ChinaRailGrid China Railway & Power Equipment Technical Standards Crosswalk Dataset (784 Curated TB/T, GB/T, CJJ/T Standards)",
+  "upload_type": "dataset",
+  "description": "Open, machine-readable bibliographic dataset (CSV & JSON) mapping 784 Chinese railway electrification, track fastening, signaling, and traction-power equipment standards (TB/T, GB/T, TB, CJJ/T) to international reference frameworks (IEC, EN, ISO, IEEE, UIC, AREMA). Includes 270 CRCC-cited railway certification standards, 430 official international adoption mappings (IDT/MOD/NEQ), 84 superseded editions with replaced_by lifecycle chains, 38 ChinaRailGrid standard hubs, 16 Chinese manufacturing clusters, 38 engineering subcategories, and 16 PDF-verified cross-standard procurement guides. Bibliographic metadata and non-normative crosswalk summaries only; full standard texts remain subject to issuing bodies' copyright.",
+  "creators": [
+    {
+      "name": "ChinaRailGrid Standards & Engineering Desk",
+      "affiliation": "ChinaRailGrid (https://www.chinarailgrid.com)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "railway electrification",
+    "overhead catenary system",
+    "Chinese railway standards",
+    "TB/T standards",
+    "GB/T standards",
+    "IEC EN crosswalk",
+    "CRCC certification",
+    "power grid equipment",
+    "traction power supply",
+    "rail fastening systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.chinarailgrid.com/standards",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.chinarailgrid.com/crcc-verify",
+      "relation": "references",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/chinarailgrid/china-railway-power-standards-crosswalk",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
