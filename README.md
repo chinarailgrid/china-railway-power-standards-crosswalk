@@ -1,6 +1,6 @@
 # China Railway & Power Equipment Standards Crosswalk
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25724361.svg)](https://doi.org/10.5281/zenodo.25724361) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25724361-007ec6.svg)](https://doi.org/10.5281/zenodo.25724361) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Open, machine-readable bibliographic dataset and engineering reference mapping Chinese railway electrification, track, signaling, and power-grid standards (`TB/T`, `GB/T`, `TB`, `CJJ/T`) to international reference frameworks (`IEC`, `EN`, `ISO`, `IEEE`, `UIC`, `AREMA`).
 
